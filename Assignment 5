@@ -1,0 +1,85 @@
+package Display;
+
+class Student2{
+	String Name;
+	int rollno,age;
+	String course;
+	void behaviour()
+	{
+	System.out.println("Behaviour:Good");	
+	}
+	void Grade() {
+		System.out.println("Grade:Excellent with O Grade");		
+	}
+	void skills()
+	{
+		System.out.println("Skill:Good leadership quality");	
+	}
+}
+
+
+
+
+
+public class Studentdetail{
+	public static void main(String[] args)
+	{
+	Student2 stud=new Student2();
+	stud.Name="Savitha";
+	stud.rollno=2316;
+	stud.age=30;
+	stud.course="Software Testing";
+	System.out.println("Student Name:"+stud.Name);
+	System.out.println("Roll No:"+stud.rollno);
+	System.out.println("Age:"+stud.age);
+	System.out.println("Course:"+stud.course);
+	stud.Grade();
+	stud.behaviour();
+	stud.skills();
+	
+	}
+}
+
+
+
+
+
+
+package Printing;
+
+   class ini{
+	   String add(int a,int b) {
+		   int c=a+b;
+		   return "Sum of a and b is:"+c;
+	   }
+   }
+public class Initialize {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ini initialize=new ini();
+		String sum=initialize.add(62,16);
+        System.out.println(sum);
+	}
+}
+
+
+
+package printing;
+
+   class ini{
+	   String mul(int a,int b,int c) {
+		   int multiple=a*b*c;
+		   return "multiplying a & b & c is:"+multiple;
+	   }
+   }
+public class Initialize {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ini initialize=new ini();
+		String sum=initialize.mul(25,73,6);
+        System.out.println(sum);
+	}
+
+}
